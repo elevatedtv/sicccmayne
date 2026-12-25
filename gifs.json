@@ -4,216 +4,278 @@
   "title": "zombie santa",
   "w": 512,
   "h": 512,
-  "added": "2026-12-17"
+  "added": "2026-12-17",
+  "page": "g/zombie-santa/",
+  "alt": "zombie santa throwing up"
  },
  {
   "file": "gifs/2026-12-17-02-pig-santa.gif",
   "title": "pig santa",
   "w": 512,
   "h": 512,
-  "added": "2026-12-17"
+  "added": "2026-12-17",
+  "page": "g/pig-santa/",
+  "alt": "pig santa throwing up"
  },
  {
   "file": "gifs/2026-12-17-01-goblin-elf.gif",
   "title": "goblin elf",
   "w": 512,
   "h": 512,
-  "added": "2026-12-17"
+  "added": "2026-12-17",
+  "page": "g/goblin-elf/",
+  "alt": "goblin elf throwing up"
  },
  {
   "file": "gifs/2026-12-16-01-elf.gif",
   "title": "elf",
   "w": 512,
   "h": 512,
-  "added": "2026-12-16"
+  "added": "2026-12-16",
+  "page": "g/elf/",
+  "alt": "elf throwing up"
  },
  {
   "file": "gifs/2026-12-15-05-robot-santa.gif",
   "title": "robot santa",
   "w": 512,
   "h": 512,
-  "added": "2026-12-15"
+  "added": "2026-12-15",
+  "page": "g/robot-santa/",
+  "alt": "robot santa throwing up"
  },
  {
   "file": "gifs/2026-12-15-04-reindeer.gif",
   "title": "reindeer",
   "w": 512,
   "h": 512,
-  "added": "2026-12-15"
+  "added": "2026-12-15",
+  "page": "g/reindeer/",
+  "alt": "reindeer throwing up"
  },
  {
   "file": "gifs/2026-12-15-03-office-rat.gif",
   "title": "office rat",
   "w": 512,
   "h": 512,
-  "added": "2026-12-15"
+  "added": "2026-12-15",
+  "page": "g/office-rat/",
+  "alt": "office rat throwing up"
  },
  {
   "file": "gifs/2026-12-15-02-santa.gif",
   "title": "santa",
   "w": 512,
   "h": 512,
-  "added": "2026-12-15"
+  "added": "2026-12-15",
+  "page": "g/santa/",
+  "alt": "santa throwing up"
  },
  {
   "file": "gifs/2026-12-15-01-toad-in-a-robe.gif",
   "title": "toad in a robe",
   "w": 512,
   "h": 512,
-  "added": "2026-12-15"
+  "added": "2026-12-15",
+  "page": "g/toad-in-a-robe/",
+  "alt": "toad in a robe throwing up"
  },
  {
   "file": "gifs/2026-12-10-02-siccc-logo-burst.gif",
   "title": "siccc logo burst",
   "w": 640,
   "h": 360,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "page": "g/siccc-logo-burst/",
+  "alt": "siccc logo burst"
  },
  {
   "file": "gifs/2026-12-10-01-slug.gif",
   "title": "slug",
   "w": 512,
   "h": 512,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "page": "g/slug/",
+  "alt": "slug throwing up"
  },
  {
   "file": "gifs/2026-12-09-03-clay-cat.gif",
   "title": "clay cat",
   "w": 512,
   "h": 512,
-  "added": "2026-12-09"
+  "added": "2026-12-09",
+  "page": "g/clay-cat/",
+  "alt": "clay cat throwing up"
  },
  {
   "file": "gifs/2026-12-09-02-blue-robot.gif",
   "title": "blue robot",
   "w": 640,
   "h": 640,
-  "added": "2026-12-09"
+  "added": "2026-12-09",
+  "page": "g/blue-robot/",
+  "alt": "blue robot throwing up"
  },
  {
   "file": "gifs/2026-12-09-01-green-robot.gif",
   "title": "green robot",
   "w": 512,
   "h": 512,
-  "added": "2026-12-09"
+  "added": "2026-12-09",
+  "page": "g/green-robot/",
+  "alt": "green robot throwing up"
  },
  {
   "file": "gifs/2026-12-03-03-donut.gif",
   "title": "donut",
   "w": 512,
   "h": 512,
-  "added": "2026-12-03"
+  "added": "2026-12-03",
+  "page": "g/donut/",
+  "alt": "donut throwing up"
  },
  {
   "file": "gifs/2026-12-03-02-sneaker-kid.gif",
   "title": "sneaker kid",
   "w": 512,
   "h": 512,
-  "added": "2026-12-03"
+  "added": "2026-12-03",
+  "page": "g/sneaker-kid/",
+  "alt": "sneaker kid throwing up"
  },
  {
   "file": "gifs/2026-12-03-01-dizzy-robot-close-up.gif",
   "title": "dizzy robot close up",
   "w": 512,
   "h": 512,
-  "added": "2026-12-03"
+  "added": "2026-12-03",
+  "page": "g/dizzy-robot-close-up/",
+  "alt": "dizzy robot close up throwing up"
  },
  {
   "file": "gifs/2026-12-02-05-sneaker.gif",
   "title": "sneaker",
   "w": 512,
   "h": 512,
-  "added": "2026-12-02"
+  "added": "2026-12-02",
+  "page": "g/sneaker/",
+  "alt": "sneaker throwing up"
  },
  {
   "file": "gifs/2026-12-02-04-purple-blob.gif",
   "title": "purple blob",
   "w": 512,
   "h": 512,
-  "added": "2026-12-02"
+  "added": "2026-12-02",
+  "page": "g/purple-blob/",
+  "alt": "purple blob throwing up"
  },
  {
   "file": "gifs/2026-12-02-03-puffy-fish.gif",
   "title": "puffy fish",
   "w": 512,
   "h": 512,
-  "added": "2026-12-02"
+  "added": "2026-12-02",
+  "page": "g/puffy-fish/",
+  "alt": "puffy fish throwing up"
  },
  {
   "file": "gifs/2026-12-02-02-dizzy-robot.gif",
   "title": "dizzy robot",
   "w": 512,
   "h": 512,
-  "added": "2026-12-02"
+  "added": "2026-12-02",
+  "page": "g/dizzy-robot/",
+  "alt": "dizzy robot throwing up"
  },
  {
   "file": "gifs/2026-12-02-01-burger.gif",
   "title": "burger",
   "w": 512,
   "h": 512,
-  "added": "2026-12-02"
+  "added": "2026-12-02",
+  "page": "g/burger/",
+  "alt": "burger throwing up"
  },
  {
   "file": "gifs/2026-12-01-04-sandwich.gif",
   "title": "sandwich",
   "w": 512,
   "h": 512,
-  "added": "2026-12-01"
+  "added": "2026-12-01",
+  "page": "g/sandwich/",
+  "alt": "sandwich throwing up"
  },
  {
   "file": "gifs/2026-12-01-03-hunched-fish.gif",
   "title": "hunched fish",
   "w": 512,
   "h": 512,
-  "added": "2026-12-01"
+  "added": "2026-12-01",
+  "page": "g/hunched-fish/",
+  "alt": "hunched fish throwing up"
  },
  {
   "file": "gifs/2026-12-01-02-siccc-logo-drip.gif",
   "title": "siccc logo drip",
   "w": 512,
   "h": 512,
-  "added": "2026-12-01"
+  "added": "2026-12-01",
+  "page": "g/siccc-logo-drip/",
+  "alt": "siccc logo drip"
  },
  {
   "file": "gifs/2026-12-01-01-sailor-fish.gif",
   "title": "sailor fish",
   "w": 512,
   "h": 512,
-  "added": "2026-12-01"
+  "added": "2026-12-01",
+  "page": "g/sailor-fish/",
+  "alt": "sailor fish throwing up"
  },
  {
   "file": "gifs/2026-11-26-05-sailor-dog.gif",
   "title": "sailor dog",
   "w": 512,
   "h": 512,
-  "added": "2026-11-26"
+  "added": "2026-11-26",
+  "page": "g/sailor-dog/",
+  "alt": "sailor dog throwing up"
  },
  {
   "file": "gifs/2026-11-26-04-fish-in-a-vest.gif",
   "title": "fish in a vest",
   "w": 512,
   "h": 341,
-  "added": "2026-11-26"
+  "added": "2026-11-26",
+  "page": "g/fish-in-a-vest/",
+  "alt": "fish in a vest throwing up"
  },
  {
   "file": "gifs/2026-11-26-03-seasick-chef.gif",
   "title": "seasick chef",
   "w": 512,
   "h": 512,
-  "added": "2026-11-26"
+  "added": "2026-11-26",
+  "page": "g/seasick-chef/",
+  "alt": "seasick chef throwing up"
  },
  {
   "file": "gifs/2026-11-26-02-zombie.gif",
   "title": "zombie",
   "w": 512,
   "h": 293,
-  "added": "2026-11-26"
+  "added": "2026-11-26",
+  "page": "g/zombie/",
+  "alt": "zombie throwing up"
  },
  {
   "file": "gifs/2026-11-26-01-queasy-blob.gif",
   "title": "queasy blob",
   "w": 512,
   "h": 288,
-  "added": "2026-11-26"
+  "added": "2026-11-26",
+  "page": "g/queasy-blob/",
+  "alt": "queasy blob throwing up"
  }
 ]

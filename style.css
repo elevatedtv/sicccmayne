@@ -70,3 +70,15 @@ main{max-width:1600px;margin:0 auto;padding:18px max(3vw,12px) 40px}
   .arrow{top:auto;bottom:80px;transform:none}
 }
 @media(prefers-reduced-motion:reduce){.tile img{transition:none}}
+
+/* Page for one GIF (g/<name>/) */
+.one-top{text-align:center;padding:14px 16px;background:var(--bile)}
+.one-top .mini{display:inline-block;margin:0;font-size:34px;color:#2a1240}
+.one{text-align:center;padding-top:28px}
+.one>img{display:block;margin:0 auto;width:min(100%,512px);max-height:68vh;height:auto;object-fit:contain;border-radius:12px}
+.one h1{font-size:clamp(24px,5vw,36px);line-height:1.2;margin:.6em 0;overflow-wrap:anywhere}
+.one-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.one-actions a,.one-actions button{background:var(--card);color:var(--ink);border:0;border-radius:999px;padding:10px 18px;font-weight:600;min-height:44px;text-decoration:none;display:inline-flex;align-items:center}
+.one-actions .main{background:var(--bile);color:#1c2a05}
+.one-nav{display:flex;justify-content:center;gap:32px;margin-top:20px}
+.one-nav a{padding:10px}

@@ -83,6 +83,14 @@ def title_of(name):
     return " ".join(base.split())
 
 
+def slug_of(title):
+    return re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-") or "gif"
+
+
+def alt_of(title):
+    return title if "logo" in title.lower() else title + " throwing up"
+
+
 def main():
     items = []
     dates = load_dates()
@@ -94,6 +102,19 @@ def main():
         items.append({"file": "gifs/" + name, "title": title_of(name),
                       "w": w, "h": h, "added": added_date(path, dates)})
     items.sort(key=lambda i: (i["added"], i["file"]), reverse=True)
+    # Page addresses. The oldest GIF with a title gets the short address, so a
+    # new GIF with the same title does not change a link that people shared.
+    used = set()
+    for it in reversed(items):
+        base = slug = slug_of(it["title"])
+        if slug in used:
+            base = slug = f"{base}-{it['added'][:10]}"
+        n = 2
+        while slug in used:
+            slug, n = f"{base}-{n}", n + 1
+        used.add(slug)
+        it["page"] = f"g/{slug}/"
+        it["alt"] = alt_of(it["title"])
     with open(OUT, "w") as f:
         json.dump(items, f, indent=1)
         f.write("\n")
