@@ -25,6 +25,7 @@ Delete the file from `gifs/` and commit. The site updates by itself.
 ## Files
 
 - `index.html`, `style.css`, `app.js`: the site.
+- `favicon.ico`, `apple-touch-icon.png`: the browser tab icon and the phone home screen icon.
 - `gifs/`: all GIFs.
 - `CNAME`: the domain (www.sicccmayne.com).
 - `gifs.json`: the GIF list. The Action makes it. You do not edit it.
