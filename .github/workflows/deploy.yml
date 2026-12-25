@@ -1,0 +1,37 @@
+# Builds the GIF list and publishes the site to GitHub Pages.
+# It runs each time you push to the main branch (for example, when you
+# upload a new GIF to the gifs/ folder on github.com).
+name: Build and publish site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0   # full history, so each GIF gets its real "added" date
+      - name: Make gifs.json
+        run: python3 scripts/build_gif_list.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@v4

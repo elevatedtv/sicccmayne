@@ -1,0 +1,41 @@
+# SICCCMAYNE
+
+A static GIF gallery for GitHub Pages.
+
+## How to add a GIF
+
+1. Put the GIF file in the `gifs/` folder.
+   - On github.com: open the `gifs` folder, click **Add file > Upload files**, drop the GIFs, click **Commit changes**.
+2. Wait about 1 minute. The GitHub Action makes a new `gifs.json` and publishes the site.
+
+That is all. You do not edit any code or list.
+
+- The file name becomes the title. Example: `sad-frog-pukes.gif` shows as "sad frog pukes".
+- "Newest" order (the default) uses this date:
+  1. A date in the file name, if there is one. Examples: `2026-11-30-sad-frog.gif` or `sad-frog_20261130.gif`. The date is not shown in the title.
+     To set the order in one day, add a number after the date: `2026-12-17-03-pig-santa.gif`. The number is not shown in the title.
+  2. If not, the date that the file was first added to GitHub.
+  3. To set a date by hand, add the file to `gifs/dates.json`, for example `{"sad-frog.gif": "2026-11-30"}`.
+- Use `.gif` or `.webp` files. Keep each file small (under about 5 MB) so the page loads fast.
+
+## How to remove a GIF
+
+Delete the file from `gifs/` and commit. The site updates by itself.
+
+## Files
+
+- `index.html`, `style.css`, `app.js`: the site.
+- `gifs/`: all GIFs.
+- `CNAME`: the domain (www.sicccmayne.com).
+- `gifs.json`: the GIF list. The Action makes it. You do not edit it.
+- `scripts/build_gif_list.py`: makes `gifs.json`.
+- `.github/workflows/deploy.yml`: the GitHub Action that builds and publishes.
+
+## Test on your computer (optional)
+
+```
+python3 scripts/build_gif_list.py
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000.

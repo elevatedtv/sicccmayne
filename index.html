@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SICCCMAYNE</title>
+<meta name="claude:search" content="SICCCMAYNE is a joke gallery of animated GIFs of characters throwing up. Visitors scroll a tiled masonry wall of GIFs, like a GIF search site, and switch between shuffled and newest-first order. Click a GIF to see it large.">
+<meta name="description" content="A gallery of GIFs of characters throwing up.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik+Wet+Paint&family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="banner" id="top">
+  <div class="banner-in">
+    <h1 class="logo">SICCCMAYNE</h1>
+    <p class="tag">A gallery of characters who did not feel so good.</p>
+  </div>
+  <svg class="drips" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 0H1200V22c-30 0-34 40-52 40s-14-40-46-40c-38 0-30 62-58 62s-18-62-60-62c-30 0-30 24-50 24s-24-24-60-24c-40 0-34 54-62 54s-22-54-64-54c-30 0-28 30-48 30s-26-30-58-30c-36 0-28 66-56 66S514 22 474 22c-30 0-28 22-48 22s-26-22-56-22c-40 0-32 48-60 48s-22-48-62-48c-30 0-30 34-50 34s-24-34-60-34c-38 0-30 58-58 58S58 22 20 22H0Z"/>
+  </svg>
+</header>
+
+<nav class="bar" aria-label="Gallery controls">
+  <div class="bar-in">
+    <a class="mini" href="#top" aria-label="Back to top">SICCCMAYNE</a>
+    <div class="seg" role="group" aria-label="Order">
+      <button type="button" id="btn-newest" data-order="newest">Newest</button>
+      <button type="button" id="btn-shuffle" data-order="shuffle">Shuffle</button>
+    </div>
+    <button type="button" class="ghost" id="btn-again" title="Shuffle again">Mix again</button>
+    <span class="count" id="count"></span>
+    <a class="ghost about-link" href="#about">About</a>
+  </div>
+</nav>
+
+<main>
+  <div class="grid" id="grid" aria-live="polite"></div>
+  <p class="status" id="status">Loading GIFs…</p>
+  <div id="more" aria-hidden="true"></div>
+</main>
+
+<footer class="foot" id="about">
+  <div class="foot-in">
+    <h2>About</h2>
+    <p>SICCCMAYNE collects GIFs of characters throwing up. New ones arrive often. Newest shows the latest first. Shuffle mixes the whole wall.</p>
+    <p class="small"><a href="#top">Back to top</a></p>
+  </div>
+</footer>
+
+<dialog class="box" id="box" aria-label="GIF">
+  <button type="button" class="x" id="box-close" aria-label="Close">×</button>
+  <button type="button" class="arrow prev" id="box-prev" aria-label="Previous GIF">‹</button>
+  <figure>
+    <img id="box-img" alt="">
+    <figcaption><span id="box-title"></span> <time id="box-date"></time></figcaption>
+  </figure>
+  <button type="button" class="arrow next" id="box-next" aria-label="Next GIF">›</button>
+  <div class="box-actions">
+    <button type="button" id="box-copy">Copy link</button>
+    <a id="box-open" href="#" target="_blank" rel="noopener">Open file</a>
+  </div>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
