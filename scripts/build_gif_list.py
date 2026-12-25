@@ -48,6 +48,17 @@ def load_dates():
         return {}
 
 
+def load_info():
+    """gifs/info.json: {"file.gif": {"name": "...", "tags": [...], "caption": "..."}}.
+    Each part is optional. The page address and the alt text still come from
+    the file name, so a new name here does not break a shared link."""
+    try:
+        with open(os.path.join(GIF_DIR, "info.json"), encoding="utf-8") as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return {}
+
+
 def added_date(path, dates):
     """Date order:
     1. gifs/dates.json, if the file is in it.
@@ -93,7 +104,7 @@ def alt_of(title):
 
 def main():
     items = []
-    dates = load_dates()
+    dates, info = load_dates(), load_info()
     for name in sorted(os.listdir(GIF_DIR)):
         if name.startswith(".") or not name.lower().endswith(TYPES):
             continue
@@ -106,7 +117,8 @@ def main():
     # new GIF with the same title does not change a link that people shared.
     used = set()
     for it in reversed(items):
-        base = slug = slug_of(it["title"])
+        file_title = it["title"]
+        base = slug = slug_of(file_title)
         if slug in used:
             base = slug = f"{base}-{it['added'][:10]}"
         n = 2
@@ -114,9 +126,14 @@ def main():
             slug, n = f"{base}-{n}", n + 1
         used.add(slug)
         it["page"] = f"g/{slug}/"
-        it["alt"] = alt_of(it["title"])
-    with open(OUT, "w") as f:
-        json.dump(items, f, indent=1)
+        it["alt"] = alt_of(file_title)
+        extra = info.get(os.path.basename(it["file"]), {})
+        it["title"] = extra.get("name") or file_title
+        for key in ("caption", "tags"):
+            if extra.get(key):
+                it[key] = extra[key]
+    with open(OUT, "w", encoding="utf-8") as f:
+        json.dump(items, f, indent=1, ensure_ascii=False)
         f.write("\n")
     print(f"gifs.json: {len(items)} files")
 
