@@ -16,6 +16,7 @@ That is all. You do not edit any code or list.
      To set the order in one day, add a number after the date: `2026-12-17-03-pig-santa.gif`. The number is not shown in the title.
   2. If not, the date that the file was first added to GitHub.
   3. To set a date by hand, add the file to `gifs/dates.json`, for example `{"sad-frog.gif": "2026-11-30"}`.
+- Each GIF gets its own page. The address comes from the title: `/g/sad-frog-pukes/`. If you rename the file, the address changes and old links stop.
 - Use `.gif` or `.webp` files. Keep each file small (under about 5 MB) so the page loads fast.
 
 ## How to remove a GIF
@@ -29,13 +30,17 @@ Delete the file from `gifs/` and commit. The site updates by itself.
 - `gifs/`: all GIFs.
 - `CNAME`: the domain (www.sicccmayne.com).
 - `gifs.json`: the GIF list. The Action makes it. You do not edit it.
+- `share.jpg`: the preview picture for links to the home page.
 - `scripts/build_gif_list.py`: makes `gifs.json`.
+- `scripts/build_pages.py`: makes one page for each GIF (`g/`), the preview pictures, `sitemap.xml` and `robots.txt`. These are not kept in git.
 - `.github/workflows/deploy.yml`: the GitHub Action that builds and publishes.
 
 ## Test on your computer (optional)
 
 ```
 python3 scripts/build_gif_list.py
+pip install pillow
+python3 scripts/build_pages.py
 python3 -m http.server 8000
 ```
 

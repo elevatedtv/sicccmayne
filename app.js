@@ -55,8 +55,8 @@
     const ratio = (item.h || 1) / (item.w || 1);
     heights[k] += ratio + 0.05;
 
-    const b = document.createElement('button');
-    b.type = 'button';
+    const b = document.createElement('a');
+    b.href = item.page || item.file;
     b.className = 'tile';
     b.dataset.t = item.title || '';
     b.dataset.i = index;
@@ -64,7 +64,7 @@
     const img = document.createElement('img');
     img.loading = 'lazy';
     img.decoding = 'async';
-    img.alt = item.title || 'GIF';
+    img.alt = item.alt || item.title || 'GIF';
     img.width = item.w || 1; img.height = item.h || 1;
     img.addEventListener('load', () => img.classList.add('in'));
     img.src = item.file;
@@ -138,7 +138,7 @@
     cur = (i + list.length) % list.length;
     const it = list[cur];
     boxImg.src = it.file;
-    boxImg.alt = it.title || 'GIF';
+    boxImg.alt = it.alt || it.title || 'GIF';
     boxTitle.textContent = it.title || '';
     boxDate.textContent = fmtDate(it.added);
     boxDate.dateTime = it.added || '';
@@ -148,7 +148,9 @@
   }
   grid.addEventListener('click', e => {
     const t = e.target.closest('.tile');
-    if (t) openBox(+t.dataset.i);
+    if (!t || e.ctrlKey || e.metaKey || e.shiftKey) return;  // let the browser open a new tab
+    e.preventDefault();
+    openBox(+t.dataset.i);
   });
   document.getElementById('box-close').addEventListener('click', () => box.close());
   document.getElementById('box-prev').addEventListener('click', () => openBox(cur - 1));
@@ -160,7 +162,7 @@
   });
   boxCopy.addEventListener('click', async () => {
     try {
-      await navigator.clipboard.writeText(new URL(list[cur].file, location.href).href);
+      await navigator.clipboard.writeText(new URL(list[cur].page || list[cur].file, location.href).href);
       boxCopy.textContent = 'Copied';
     } catch { boxCopy.textContent = 'Copy failed'; }
   });

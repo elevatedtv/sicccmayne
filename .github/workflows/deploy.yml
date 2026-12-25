@@ -29,6 +29,11 @@ jobs:
           fetch-depth: 0   # full history, so each GIF gets its real "added" date
       - name: Make gifs.json
         run: python3 scripts/build_gif_list.py
+      - name: Make the GIF pages and preview pictures
+        run: |
+          python3 -m venv /tmp/venv
+          /tmp/venv/bin/pip install --quiet pillow
+          /tmp/venv/bin/python scripts/build_pages.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
