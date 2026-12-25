@@ -54,6 +54,8 @@ main{max-width:1600px;margin:0 auto;padding:18px max(3vw,12px) 40px}
 .box figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:10px;max-width:min(92vw,900px)}
 .box img{max-width:100%;max-height:72vh;border-radius:12px;image-rendering:auto;min-width:min(60vw,320px)}
 .box figcaption{font-weight:600}
+.box figcaption{text-align:center}
+.box .cap{margin:.2em 0 0;font-weight:400}
 .box time{color:var(--mute);font-weight:400;font-size:14px;margin-left:.5em}
 .x{position:fixed;top:12px;right:12px;width:48px;height:48px;border-radius:50%;border:0;background:var(--card);color:var(--ink);font-size:28px;line-height:1}
 .arrow{position:fixed;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:0;background:var(--card);color:var(--bile);font-size:34px;line-height:1}
@@ -77,6 +79,8 @@ main{max-width:1600px;margin:0 auto;padding:18px max(3vw,12px) 40px}
 .one{text-align:center;padding-top:28px}
 .one>img{display:block;margin:0 auto;width:min(100%,512px);max-height:68vh;height:auto;object-fit:contain;border-radius:12px}
 .one h1{font-size:clamp(24px,5vw,36px);line-height:1.2;margin:.6em 0;overflow-wrap:anywhere}
+.one .cap{font-size:18px;margin:-.4em 0 .8em;overflow-wrap:anywhere}
+.one .tags{color:var(--mute);font-size:14px;margin:0 0 18px;overflow-wrap:anywhere}
 .one-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
 .one-actions a,.one-actions button{background:var(--card);color:var(--ink);border:0;border-radius:999px;padding:10px 18px;font-weight:600;min-height:44px;text-decoration:none;display:inline-flex;align-items:center}
 .one-actions .main{background:var(--bile);color:#1c2a05}

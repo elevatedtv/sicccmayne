@@ -28,7 +28,7 @@ PAGE = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{name} GIF | SICCCMAYNE</title>
+<title>{plain} GIF | SICCCMAYNE</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website">
@@ -52,7 +52,7 @@ PAGE = """<!DOCTYPE html>
 <header class="one-top"><a class="mini" href="../../">SICCCMAYNE</a></header>
 <main class="one">
   <img src="../../{file}" alt="{alt}" width="{w}" height="{h}">
-  <h1>{name}</h1>
+  <h1>{name}</h1>{caption}{tags}
   <div class="one-actions">
     <a class="main" href="../../">See all the GIFs</a>
     <button type="button" id="copy">Copy link</button>
@@ -96,7 +96,7 @@ def make_preview(src, dest):
 
 
 def main():
-    with open(os.path.join(ROOT, "gifs.json")) as f:
+    with open(os.path.join(ROOT, "gifs.json"), encoding="utf-8") as f:
         items = json.load(f)
     base = base_url()
     for folder in ("g", "previews"):
@@ -115,9 +115,14 @@ def main():
         else:
             image, iw, ih = gif_url, it["w"], it["h"]
         name = it["title"][:1].upper() + it["title"][1:]
+        plain = name.rstrip(".")
+        caption, tags = it.get("caption", ""), it.get("tags", [])
+        desc = f"{plain} GIF on SICCCMAYNE, a gallery of GIFs of characters throwing up."
         html = PAGE.format(
-            name=escape(name), alt=escape(it["alt"]),
-            desc=escape(f"{name} GIF on SICCCMAYNE, a gallery of GIFs of characters throwing up."),
+            name=escape(name), plain=escape(plain),
+            caption=f'\n  <p class="cap">{escape(caption)}</p>' if caption else "",
+            tags=f'\n  <p class="tags">{escape(" ".join("#" + t.replace(" ", "") for t in tags))}</p>' if tags else "", alt=escape(it["alt"]),
+            desc=escape(f"{caption} {desc}".strip()),
             url=escape(url), image=escape(image), iw=iw, ih=ih,
             file=escape(quote(it["file"])), w=it["w"], h=it["h"],
             prev=items[i - 1]["page"].split("/")[1],

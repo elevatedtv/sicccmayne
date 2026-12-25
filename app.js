@@ -123,6 +123,7 @@
   const box = document.getElementById('box');
   const boxImg = document.getElementById('box-img');
   const boxTitle = document.getElementById('box-title');
+  const boxCap = document.getElementById('box-cap');
   const boxDate = document.getElementById('box-date');
   const boxOpen = document.getElementById('box-open');
   const boxCopy = document.getElementById('box-copy');
@@ -140,6 +141,8 @@
     boxImg.src = it.file;
     boxImg.alt = it.alt || it.title || 'GIF';
     boxTitle.textContent = it.title || '';
+    boxCap.textContent = it.caption || '';
+    boxCap.hidden = !it.caption;
     boxDate.textContent = fmtDate(it.added);
     boxDate.dateTime = it.added || '';
     boxOpen.href = it.file;
