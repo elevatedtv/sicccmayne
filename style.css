@@ -66,6 +66,9 @@ main{max-width:1600px;margin:0 auto;padding:18px max(3vw,12px) 40px}
 
 @media(max-width:600px){
   .mini{display:none}
+  .bar-in{gap:6px}
+  .ghost{padding:8px 10px;font-size:14px}
+  .seg button{padding:8px 11px;font-size:14px}
   .seg{margin-right:auto}
   .count{width:100%;order:9}
   .grid,.col{gap:8px}

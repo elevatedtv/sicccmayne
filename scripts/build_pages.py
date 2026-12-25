@@ -62,6 +62,7 @@ PAGE = """<!DOCTYPE html>
     <a href="../{prev}/">‹ Previous</a>
     <a href="../{next}/">Next ›</a>
   </nav>
+  <p class="one-social">More siccc on Instagram: <a href="https://www.instagram.com/sicccmayne" target="_blank" rel="me noopener">@sicccmayne</a></p>
 </main>
 <script>
 document.getElementById('copy').addEventListener('click', async e => {{
