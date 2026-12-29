@@ -2,7 +2,7 @@
 VOICE: loud, gross-out cartoon joke, but clean and easy to scroll.
 IDEA: an airline sick bag: a printed banner with a dripping lower edge.
 PICTURE: the GIF wall itself, under a drippy chartreuse banner.
-COLOUR and TYPE: bile chartreuse + deep grape ground + hot pink accent; Rubik Wet Paint for the name, Rubik for text.
+COLOUR and TYPE: bile chartreuse + deep grape ground + hot pink accent; bubble graffiti letters (logo.svg) for the name, Bagel Fat One for small headings, Rubik for text.
 LAYOUT: full-width banner, sticky control bar, masonry wall up to 1600px, footer.
 */
 :root{color-scheme:dark;--bg:#170f22;--ink:#f3eefa;--mute:#b3a6c6;--bile:#b8f02a;--bile-d:#8fc21a;--pink:#ff5fa2;--card:#241835;--line:#3a2a52}
@@ -13,16 +13,17 @@ a{color:var(--bile)}
 button{font:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--pink);outline-offset:2px}
 
-.banner{background:var(--bile);color:#1c2a05;padding:clamp(28px,5vw,56px) max(5vw,16px) 0}
+.banner{background:var(--bile);color:#1c2a05;padding:clamp(16px,2.4vw,32px) max(5vw,16px) 0}
 .banner-in{max-width:1600px;margin:0 auto;text-align:center}
-.logo{font-family:"Rubik Wet Paint",Rubik,sans-serif;font-weight:400;font-size:clamp(44px,11vw,140px);line-height:1;margin:0;letter-spacing:.01em;color:#2a1240;overflow-wrap:anywhere}
-.tag{margin:.4em 0 0;font-weight:600;font-size:clamp(15px,2vw,19px)}
+.logo{margin:0;line-height:0}
+.logo img{width:100%;max-width:1120px;height:auto}
+.tag{margin:.5em 0 0;font-weight:800;font-size:clamp(15px,2vw,19px)}
 .banner-in{padding-bottom:12px}
 .drips{display:block;width:calc(100% + 2*max(5vw,16px));margin:0 calc(-1*max(5vw,16px));height:clamp(40px,7vw,90px);fill:var(--bile);background:var(--bg)}
 
 .bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .bar-in{max-width:1600px;margin:0 auto;padding:10px max(3vw,12px);display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.mini{font-family:"Rubik Wet Paint",Rubik,sans-serif;font-size:22px;color:var(--bile);text-decoration:none;margin-right:auto}
+.mini{font-family:"Bagel Fat One",Rubik,sans-serif;font-size:22px;color:var(--bile);text-decoration:none;margin-right:auto}
 .seg{display:inline-flex;background:var(--card);border-radius:999px;padding:4px;border:1px solid var(--line)}
 .seg button{border:0;background:none;color:var(--mute);padding:8px 16px;border-radius:999px;min-height:40px;font-weight:600}
 .seg button[aria-pressed=true]{background:var(--bile);color:#1c2a05}
@@ -45,7 +46,7 @@ main{max-width:1600px;margin:0 auto;padding:18px max(3vw,12px) 40px}
 
 .foot{border-top:1px solid var(--line);background:#120a1b}
 .foot-in{max-width:70ch;margin:0 auto;padding:40px 16px 56px}
-.foot h2{font-family:"Rubik Wet Paint",Rubik,sans-serif;font-weight:400;font-size:36px;color:var(--bile);margin:0 0 .3em}
+.foot h2{font-family:"Bagel Fat One",Rubik,sans-serif;font-weight:400;font-size:36px;color:var(--bile);margin:0 0 .3em}
 .small{font-size:14px}
 
 .box{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100vw;height:100vh;color:var(--ink)}
@@ -66,6 +67,7 @@ main{max-width:1600px;margin:0 auto;padding:18px max(3vw,12px) 40px}
 
 @media(max-width:600px){
   .mini{display:none}
+  .logo img{max-width:340px}
   .bar-in{gap:6px}
   .ghost{padding:8px 10px;font-size:14px}
   .seg button{padding:8px 11px;font-size:14px}
@@ -78,7 +80,8 @@ main{max-width:1600px;margin:0 auto;padding:18px max(3vw,12px) 40px}
 
 /* Page for one GIF (g/<name>/) */
 .one-top{text-align:center;padding:14px 16px;background:var(--bile)}
-.one-top .mini{display:inline-block;margin:0;font-size:34px;color:#2a1240}
+.one-top a{display:inline-block;line-height:0}
+.one-top img{width:min(300px,76vw);height:auto}
 .one{text-align:center;padding-top:28px}
 .one>img{display:block;margin:0 auto;width:min(100%,512px);max-height:68vh;height:auto;object-fit:contain;border-radius:12px}
 .one h1{font-size:clamp(24px,5vw,36px);line-height:1.2;margin:.6em 0;overflow-wrap:anywhere}

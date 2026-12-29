@@ -45,11 +45,11 @@ PAGE = """<!DOCTYPE html>
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rubik+Wet+Paint&family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 </head>
 <body>
-<header class="one-top"><a class="mini" href="../../">SICCCMAYNE</a></header>
+<header class="one-top"><a href="../../"><img src="../../logo.svg" alt="SICCCMAYNE" width="5992" height="1043"></a></header>
 <main class="one">
   <img src="../../{file}" alt="{alt}" width="{w}" height="{h}">
   <h1>{name}</h1>{caption}{tags}

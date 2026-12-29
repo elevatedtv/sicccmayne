@@ -36,6 +36,7 @@ Delete the file from `gifs/` and commit. The site updates by itself.
 ## Files
 
 - `index.html`, `style.css`, `app.js`: the site.
+- `logo.svg`, `logo-stacked.svg`: the name in bubble letters (one line, and two lines for phones).
 - `favicon.ico`, `apple-touch-icon.png`: the browser tab icon and the phone home screen icon.
 - `gifs/`: all GIFs.
 - `CNAME`: the domain (www.sicccmayne.com).
