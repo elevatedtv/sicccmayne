@@ -97,13 +97,18 @@
   "page": "g/zombie-santa/",
   "alt": "zombie santa throwing up",
   "tags": [
-   "siccc",
-   "puke",
-   "barf",
+   "zombie",
    "robot",
    "santa",
+   "christmas",
+   "sick",
+   "puke",
+   "barf",
+   "vomit",
    "siq",
-   "siccmayne"
+   "siiick",
+   "siccc",
+   "sicccmayne"
   ]
  },
  {
@@ -116,13 +121,17 @@
   "alt": "pig santa throwing up",
   "caption": "oink oink oink.",
   "tags": [
-   "siccc",
-   "puke",
-   "barf",
    "pig",
    "santa",
+   "christmas",
+   "sick",
+   "puke",
+   "barf",
+   "vomit",
    "siq",
-   "siccmayne"
+   "siiick",
+   "siccc",
+   "sicccmayne"
   ]
  },
  {
@@ -134,13 +143,18 @@
   "page": "g/goblin-elf/",
   "alt": "goblin elf throwing up",
   "tags": [
-   "siccc",
-   "puke",
-   "barf",
+   "goblin",
    "elf",
    "santa",
+   "christmas",
+   "sick",
+   "puke",
+   "barf",
+   "vomit",
    "siq",
-   "siccmayne"
+   "siiick",
+   "siccc",
+   "sicccmayne"
   ]
  },
  {
@@ -153,13 +167,17 @@
   "alt": "elf throwing up",
   "caption": "Merry Slopmas!",
   "tags": [
-   "siccc",
-   "puke",
-   "barf",
    "elf",
    "santa",
+   "christmas",
+   "sick",
+   "puke",
+   "barf",
+   "vomit",
    "siq",
-   "siccmayne"
+   "siiick",
+   "siccc",
+   "sicccmayne"
   ]
  },
  {
@@ -171,13 +189,17 @@
   "page": "g/robot-santa/",
   "alt": "robot santa throwing up",
   "tags": [
-   "siccc",
-   "puke",
-   "barf",
    "robot",
    "santa",
+   "christmas",
+   "sick",
+   "puke",
+   "barf",
+   "vomit",
    "siq",
-   "siccmayne"
+   "siiick",
+   "siccc",
+   "sicccmayne"
   ]
  },
  {
@@ -189,13 +211,17 @@
   "page": "g/reindeer/",
   "alt": "reindeer throwing up",
   "tags": [
-   "siccc",
-   "puke",
-   "barf",
    "reindeer",
    "santa",
+   "christmas",
+   "sick",
+   "puke",
+   "barf",
+   "vomit",
    "siq",
-   "siccmayne"
+   "siiick",
+   "siccc",
+   "sicccmayne"
   ]
  },
  {
@@ -205,7 +231,20 @@
   "h": 512,
   "added": "2026-12-15",
   "page": "g/office-rat/",
-  "alt": "office rat throwing up"
+  "alt": "office rat throwing up",
+  "tags": [
+   "rat",
+   "office",
+   "work",
+   "sick",
+   "puke",
+   "barf",
+   "vomit",
+   "siq",
+   "siiick",
+   "siccc",
+   "sicccmayne"
+  ]
  },
  {
   "file": "gifs/2026-12-15-02-santa.gif",
@@ -216,12 +255,16 @@
   "page": "g/santa/",
   "alt": "santa throwing up",
   "tags": [
-   "siccc",
+   "santa",
+   "christmas",
+   "sick",
    "puke",
    "barf",
-   "santa",
+   "vomit",
    "siq",
-   "siccmayne"
+   "siiick",
+   "siccc",
+   "sicccmayne"
   ]
  },
  {
@@ -233,13 +276,16 @@
   "page": "g/toad-in-a-robe/",
   "alt": "toad in a robe throwing up",
   "tags": [
-   "siccc",
-   "puke",
-   "barf",
    "toad",
    "robe",
+   "sick",
+   "puke",
+   "barf",
+   "vomit",
    "siq",
-   "siccmayne"
+   "siiick",
+   "siccc",
+   "sicccmayne"
   ]
  },
  {
@@ -250,7 +296,19 @@
   "added": "2026-12-10",
   "page": "g/siccc-logo-burst/",
   "alt": "siccc logo burst",
-  "caption": "fukkin SICCC!"
+  "caption": "fukkin SICCC!",
+  "tags": [
+   "graffiti",
+   "text",
+   "sick",
+   "puke",
+   "barf",
+   "vomit",
+   "siq",
+   "siiick",
+   "siccc",
+   "sicccmayne"
+  ]
  },
  {
   "file": "gifs/2026-12-10-01-slug.gif",
@@ -262,13 +320,16 @@
   "alt": "slug throwing up",
   "caption": "Slug dub.",
   "tags": [
-   "siccc",
-   "puke",
-   "barf",
    "slug",
    "bath salts",
+   "sick",
+   "puke",
+   "barf",
+   "vomit",
    "siq",
-   "siccmayne"
+   "siiick",
+   "siccc",
+   "sicccmayne"
   ]
  },
  {
@@ -280,12 +341,16 @@
   "page": "g/blue-robot/",
   "alt": "blue robot throwing up",
   "tags": [
-   "barf",
+   "robot",
+   "dizzy",
+   "sick",
    "puke",
+   "barf",
+   "vomit",
    "siq",
+   "siiick",
    "siccc",
-   "siccmayne",
-   "robot"
+   "sicccmayne"
   ]
  },
  {
@@ -295,7 +360,19 @@
   "h": 512,
   "added": "2026-12-09",
   "page": "g/green-robot/",
-  "alt": "green robot throwing up"
+  "alt": "green robot throwing up",
+  "tags": [
+   "robot",
+   "dizzy",
+   "sick",
+   "puke",
+   "barf",
+   "vomit",
+   "siq",
+   "siiick",
+   "siccc",
+   "sicccmayne"
+  ]
  },
  {
   "file": "gifs/2026-12-03-03-donut.gif",
@@ -305,7 +382,20 @@
   "added": "2026-12-03",
   "page": "g/donut/",
   "alt": "donut throwing up",
-  "caption": "Dunkin'."
+  "caption": "Dunkin'.",
+  "tags": [
+   "donut",
+   "food",
+   "dizzy",
+   "sick",
+   "puke",
+   "barf",
+   "vomit",
+   "siq",
+   "siiick",
+   "siccc",
+   "sicccmayne"
+  ]
  },
  {
   "file": "gifs/2026-12-03-02-sneaker-kid.gif",
@@ -314,7 +404,20 @@
   "h": 512,
   "added": "2026-12-03",
   "page": "g/sneaker-kid/",
-  "alt": "sneaker kid throwing up"
+  "alt": "sneaker kid throwing up",
+  "tags": [
+   "sneaker",
+   "hitop",
+   "graffiti",
+   "sick",
+   "puke",
+   "barf",
+   "vomit",
+   "siq",
+   "siiick",
+   "siccc",
+   "sicccmayne"
+  ]
  },
  {
   "file": "gifs/2026-12-03-01-dizzy-robot-close-up.gif",
@@ -323,7 +426,19 @@
   "h": 512,
   "added": "2026-12-03",
   "page": "g/dizzy-robot-close-up/",
-  "alt": "dizzy robot close up throwing up"
+  "alt": "dizzy robot close up throwing up",
+  "tags": [
+   "robot",
+   "dizzy",
+   "sick",
+   "puke",
+   "barf",
+   "vomit",
+   "siq",
+   "siiick",
+   "siccc",
+   "sicccmayne"
+  ]
  },
  {
   "file": "gifs/2026-12-02-05-sneaker.gif",
@@ -332,7 +447,19 @@
   "h": 512,
   "added": "2026-12-02",
   "page": "g/sneaker/",
-  "alt": "sneaker throwing up"
+  "alt": "sneaker throwing up",
+  "tags": [
+   "sneaker",
+   "shoe",
+   "sick",
+   "puke",
+   "barf",
+   "vomit",
+   "siq",
+   "siiick",
+   "siccc",
+   "sicccmayne"
+  ]
  },
  {
   "file": "gifs/2026-12-02-04-purple-blob.gif",
@@ -341,7 +468,19 @@
   "h": 512,
   "added": "2026-12-02",
   "page": "g/purple-blob/",
-  "alt": "purple blob throwing up"
+  "alt": "purple blob throwing up",
+  "tags": [
+   "purple",
+   "blob",
+   "sick",
+   "puke",
+   "barf",
+   "vomit",
+   "siq",
+   "siiick",
+   "siccc",
+   "sicccmayne"
+  ]
  },
  {
   "file": "gifs/2026-12-02-03-puffy-fish.gif",
@@ -350,7 +489,19 @@
   "h": 512,
   "added": "2026-12-02",
   "page": "g/puffy-fish/",
-  "alt": "puffy fish throwing up"
+  "alt": "puffy fish throwing up",
+  "tags": [
+   "fish",
+   "nausea",
+   "sick",
+   "puke",
+   "barf",
+   "vomit",
+   "siq",
+   "siiick",
+   "siccc",
+   "sicccmayne"
+  ]
  },
  {
   "file": "gifs/2026-12-02-02-dizzy-robot.gif",
@@ -359,7 +510,19 @@
   "h": 512,
   "added": "2026-12-02",
   "page": "g/dizzy-robot/",
-  "alt": "dizzy robot throwing up"
+  "alt": "dizzy robot throwing up",
+  "tags": [
+   "robot",
+   "dizzy",
+   "sick",
+   "puke",
+   "barf",
+   "vomit",
+   "siq",
+   "siiick",
+   "siccc",
+   "sicccmayne"
+  ]
  },
  {
   "file": "gifs/2026-12-02-01-burger.gif",
@@ -368,7 +531,20 @@
   "h": 512,
   "added": "2026-12-02",
   "page": "g/burger/",
-  "alt": "burger throwing up"
+  "alt": "burger throwing up",
+  "tags": [
+   "burger",
+   "lunch",
+   "food",
+   "sick",
+   "puke",
+   "barf",
+   "vomit",
+   "siq",
+   "siiick",
+   "siccc",
+   "sicccmayne"
+  ]
  },
  {
   "file": "gifs/2026-12-01-04-sandwich.gif",
@@ -377,7 +553,20 @@
   "h": 512,
   "added": "2026-12-01",
   "page": "g/sandwich/",
-  "alt": "sandwich throwing up"
+  "alt": "sandwich throwing up",
+  "tags": [
+   "sandwich",
+   "lunch",
+   "food",
+   "sick",
+   "puke",
+   "barf",
+   "vomit",
+   "siq",
+   "siiick",
+   "siccc",
+   "sicccmayne"
+  ]
  },
  {
   "file": "gifs/2026-12-01-03-hunched-fish.gif",
@@ -386,7 +575,19 @@
   "h": 512,
   "added": "2026-12-01",
   "page": "g/hunched-fish/",
-  "alt": "hunched fish throwing up"
+  "alt": "hunched fish throwing up",
+  "tags": [
+   "fish",
+   "nausea",
+   "sick",
+   "puke",
+   "barf",
+   "vomit",
+   "siq",
+   "siiick",
+   "siccc",
+   "sicccmayne"
+  ]
  },
  {
   "file": "gifs/2026-12-01-01-sailor-fish.gif",
@@ -395,7 +596,20 @@
   "h": 512,
   "added": "2026-12-01",
   "page": "g/sailor-fish/",
-  "alt": "sailor fish throwing up"
+  "alt": "sailor fish throwing up",
+  "tags": [
+   "fish",
+   "sailor",
+   "seasick",
+   "sick",
+   "puke",
+   "barf",
+   "vomit",
+   "siq",
+   "siiick",
+   "siccc",
+   "sicccmayne"
+  ]
  },
  {
   "file": "gifs/2026-11-26-05-sailor-dog.gif",
@@ -404,6 +618,19 @@
   "h": 512,
   "added": "2026-11-26",
   "page": "g/sailor-dog/",
-  "alt": "sailor dog throwing up"
+  "alt": "sailor dog throwing up",
+  "tags": [
+   "dog",
+   "sailor",
+   "seasick",
+   "sick",
+   "puke",
+   "barf",
+   "vomit",
+   "siq",
+   "siiick",
+   "siccc",
+   "sicccmayne"
+  ]
  }
 ]
